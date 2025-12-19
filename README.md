@@ -1,4 +1,4 @@
-# Fullstack React User Management App & Todos App
+# Mini Project React User Management App & Todos App
 
 A modern, responsive user management application built with React, Vite, and Tailwind CSS. This app allows users to register, login, and view a directory of users with detailed profiles. It uses DummyJSON API for backend simulation why im not used https://reqres.in/ because the form swegger im test error!!!! this project include jest testing.
 
